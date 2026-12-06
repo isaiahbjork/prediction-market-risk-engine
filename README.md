@@ -2,6 +2,10 @@
 
 Risk primitives for **prediction-market books**.
 
+**Case study (78 s)** · click the frame to play
+
+[![Prediction-market risk engine case study video, 78 seconds](docs/case-study-poster.jpg)](https://isaiahbjork.github.io/prediction-market-risk-engine/case-study.mp4)
+
 If you run paper trading that marks to an external CLOB, make markets, or hold a portfolio of event contracts, you need more than a 25% max position size. Thin markets can be pushed. Near-certain outcomes can be farmed. Correlated contracts look independent until one factor resolves and the whole book pays at once.
 
 This library is a small, dependency-free Python core for:
