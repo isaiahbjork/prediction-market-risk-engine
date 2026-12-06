@@ -144,3 +144,5 @@ MIT — see `LICENSE`.
 ## Related write-up
 
 [Sizing risk on event contracts](https://isaiahbjork.com/writing/prediction-market-risk-engine)
+
+Built by [Isaiah Bjorklund](https://isaiahbjork.com).

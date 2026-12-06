@@ -18,7 +18,6 @@ QUANT = ROOT / "data" / "quant_results.json"
 
 # Local monorepo layout only (not required for the public package)
 SITE_CANDIDATES = [
-    Path("/Users/zay/isaiah-bjork-website"),
     ROOT.parent.parent / "isaiah-bjork-website",
 ]
 
