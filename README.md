@@ -19,8 +19,8 @@ No framework. No API keys. Copy the files or install as a module.
 ## Install / run
 
 ```bash
-cd pm-risk-engine
-python3 risk_engine.py      # self-test + correlation demo
+cd prediction-market-risk-engine
+python3 risk_engine.py      # self-test + correlation examples
 python3 manipulation.py    # attack economics + threshold grid
 python3 quant_suite.py      # full 0.1¢–99¢ grid + multi-seed Monte Carlo
 python3 tests/test_risk.py  # unit + grid + MC assertions
@@ -117,7 +117,7 @@ See `manipulation.py`.
 
 ```
 pm-risk-engine/
-  risk_engine.py      # core: Position, RiskEngine, demos
+  risk_engine.py      # core: Position, RiskEngine, examples
   manipulation.py     # dual-book attack sim + threshold grid
   README.md
   LICENSE             # MIT

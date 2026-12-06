@@ -279,11 +279,11 @@ class RiskEngine:
         return True, "ok", details
 
 
-def demo_examples(account: float = 5_000) -> None:
+def run_examples(account: float = 5_000) -> None:
     """Walk through House-seat and presidential examples."""
     risk = RiskEngine()
     print("=" * 70)
-    print("  CONTINUOUS CORRELATION DEMO")
+    print("  CONTINUOUS CORRELATION EXAMPLES")
     print("=" * 70)
 
     print("\n[1] Three House Dem YES legs  (ρ ≈ 0.40 / factor load 0.45)\n")
@@ -362,4 +362,4 @@ def _self_test() -> None:
 
 if __name__ == "__main__":
     _self_test()
-    demo_examples()
+    run_examples()

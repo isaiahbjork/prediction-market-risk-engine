@@ -26,7 +26,7 @@ Homepage = "https://github.com/isaiahbjork/prediction-market-risk-engine"
 Documentation = "https://isaiahbjork.com/writing/prediction-market-risk-engine"
 
 [project.scripts]
-pm-risk-demo = "risk_engine:demo_examples"
+pm-risk-examples = "risk_engine:run_examples"
 
 [build-system]
 requires = ["setuptools>=61"]
